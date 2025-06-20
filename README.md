@@ -66,11 +66,19 @@ GreenCart is a modern, minimal grocery delivery web application built with **Rea
 
 ### 🛍️ **Seller Dashboard Features**
 
-* ✅ Add new products (with multiple images)
-* ✅ View and manage product listings
-* ✅ Update product stock (inStock / out of stock)
-* ✅ View all orders placed for their products
-* ✅ Seller authentication (login, logout, check auth status)
+✅ Add new products (with multiple images)
+
+
+✅ View and manage product listings
+
+
+✅ Update product stock (inStock / out of stock)
+
+
+✅ View all orders placed for their products
+
+
+✅ Seller authentication (login, logout, check auth status)
 
 ---
 
