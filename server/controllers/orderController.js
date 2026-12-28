@@ -107,7 +107,7 @@ export const stripeWebhooks = async (request, response)=>{
     // Stripe Gateway Initialize
     const stripeInstance = new stripe(process.env.STRIPE_SECRET_KEY)
 
-    const sig = reqeust.headers["stripe-signature"]
+    const sig = request.headers["stripe-signature"]
     let event;
     try {
         event = stripeInstance.webhooks.constructEvent(
